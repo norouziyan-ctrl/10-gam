@@ -1,0 +1,18 @@
+{
+  "name": "GET10",
+  "short_name": "GET10",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#14172c",
+  "theme_color": "#14172c",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;rect width='100' height='100' rx='20' fill='#14172c'/&gt;&lt;text x='50' y='68' font-size='54' text-anchor='middle' fill='#e8b34c' font-family='sans-serif' font-weight='900'&gt;10&lt;/text&gt;&lt;/svg&gt;",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ],
+  "id": "GET10",
+  "description": "to play this game you should ad nearby digits to make 10 or choose same numbers to be eliminated"
+}
